@@ -20,6 +20,12 @@ npm start
 Use the Expo Go app to scan the development QR code, or run `npm run android`,
 `npm run ios`, or `npm run web` for a platform-specific preview.
 
+## Deploy on Vercel
+
+Import this repository from GitHub with the project root set to the repository
+root. `vercel.json` configures the Expo web export and `dist` output directory;
+deployments from `main` will be published automatically.
+
 ## Current MVP scope
 
 The app includes the responsive navigation shell, searchable and filterable
